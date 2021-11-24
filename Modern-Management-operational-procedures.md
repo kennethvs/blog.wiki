@@ -22,6 +22,7 @@ Weekly
 -- Remove old devices from Microsoft Endpoint Manager
 -- Remove old devices from Azure Active Directory
 - Export device configuration to documentation file
+- Check OneDrive sync Health
 
 Monthly
 - Check update of Security baselines, if yes.. then implement release moderately by means of. deployment rings
@@ -32,15 +33,18 @@ Monthly
 -- Validate Safeguards
 -- Validate Windows Update Reporting 
 - Monthly report (NNTB)
-- Go through the list of unwanted software and disable actions to remove it
+- Go through the list of unwanted software and take actions to remove it
 - Validate the Secure Score and implement recommendations
-- Validate tenant settings agains baseline
+- Validate tenant settings against baseline
 - Check Apps Health in the Microsoft 365 Apps admin center
+- Validate DKIM/DMARC/SPF records in monitoring solution (like Valimail etc..)
+- Check Exchange Mailflow report
 
 Quarter
 - Check if there are new apps that need to be included in APP/ACP?
 - Check to what extent EXO configuration still complies with "Standard" best practice from Microsoft
 - Check and govern inactive Guest users
+- Cleanup any unused Teams/SharePoint environments
 - Review Admins within the environment
 
 Half year
