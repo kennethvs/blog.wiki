@@ -23,6 +23,10 @@ Weekly
 -- Remove old devices from Azure Active Directory
 - Export device configuration to documentation file
 - Check OneDrive sync Health
+- Review Endpoint analytics
+-- Startup performance
+-- Application reliability
+-- 
 
 Monthly
 - Check update of Security baselines, if yes.. then implement release moderately by means of. deployment rings
